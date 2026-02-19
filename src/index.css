@@ -1,0 +1,80 @@
+.app {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+  transition: background 0.3s;
+}
+
+.app.dark { background: #0f0f0f; color: #e0e0e0; }
+
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+h1 { margin: 0; }
+
+.dark-toggle {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 9999px;
+  background: #1d9bf0;
+  color: white;
+  cursor: pointer;
+}
+
+.inputs {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.app.dark .inputs { background: #1f1f1f; }
+
+.inputs label { display: block; margin-bottom: 16px; font-weight: 500; }
+
+.inputs input, .inputs textarea, .inputs select {
+  width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #ccc;
+}
+
+.app.dark .inputs input, .app.dark .inputs textarea { background: #333; color: white; border-color: #555; }
+
+.emoji-picker, .templates { margin: 20px 0; }
+.emoji-picker button, .template-btn {
+  padding: 10px 14px; margin: 4px; border: none; border-radius: 9999px; cursor: pointer;
+  font-size: 20px; background: #eee;
+}
+.app.dark .emoji-picker button, .app.dark .template-btn { background: #333; }
+
+#post-preview {
+  max-width: 520px; margin: 30px auto; padding: 20px; border-radius: 16px;
+  background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  text-align: left;
+}
+
+.twitter { border: 3px solid #1d9bf0; }
+.instagram { border: 3px solid #e1306c; background: linear-gradient(135deg, #f56040, #c13584); color: white; }
+.linkedin { border: 3px solid #0a66c2; }
+
+.avatar { width: 52px; height: 52px; border-radius: 50%; margin-right: 12px; object-fit: cover; }
+
+.username { font-weight: 700; }
+.verified { color: #1d9bf0; font-size: 18px; }
+
+.content { font-size: 16px; line-height: 1.5; margin: 12px 0; }
+
+.footer { display: flex; justify-content: space-between; color: #555; font-size: 14px; }
+
+.stats { display: flex; gap: 24px; }
+
+.download-btn {
+  display: block; margin: 40px auto; padding: 16px 48px; font-size: 18px;
+  background: #1d9bf0; color: white; border: none; border-radius: 9999px;
+  cursor: pointer; font-weight: 600;
+}
+
+.download-btn:hover { background: #0c7abf; }

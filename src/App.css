@@ -1,0 +1,91 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.preview {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.post {
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  max-width: 500px;
+}
+
+.twitter .post {
+  background-color: #f0f8ff; /* Light blue theme */
+}
+
+.instagram .username {
+  background-color: #f0f8ff; /* Light blue theme */
+}
+
+.header {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.content {
+  margin-bottom: 10px;
+}
+
+.footer {
+  color: rgb(37, 35, 35);
+  font-size: 0.8em;
+}
+
+/* Add this to existing CSS */
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.twitter .username { color: #0f1419; }
+.twitter .content { color: #0f1419; }
+.twitter .footer { color: #536471; }
+.twitter .stats span { margin-right: 20px; cursor: default; }
+
+.footer-credit {
+  text-align: center;
+  margin-top: 60px;
+  padding: 20px;
+  color: #777;
+  font-size: 14px;
+  border-top: 1px solid #eee;
+}
+
+.app.dark .footer-credit {
+  color: #aaa;
+  border-top-color: #333;
+}
+
+.footer-credit a {
+  color: #1d9bf0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-credit a:hover {
+  text-decoration: underline;
+}
